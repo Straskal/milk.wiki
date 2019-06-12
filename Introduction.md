@@ -14,6 +14,7 @@ end
 function callbacks.render()
  -- render calls go here
 end
+return callbacks
 ```
 
 The heart and soul of every real time video game is it's game loop. Here is some pseudo code:
