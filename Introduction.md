@@ -25,17 +25,21 @@ return callbacks
 
 The heart and soul of every real time video game is it's **game loop**. Here is some pseudo code:
 ```lua
+start_up()
 while (game_is_running) { -- a single iteration through this while loop is a 'game frame'
  handle_events()          -- handles any window events and updating the state of input devices
  run_game_logic()         -- runs any necessary game logic and updates the state of the game
  render()                 -- renders the updated game state to the screen
 }
+shut_down()
 ```
 Here is some high level pseudo code of **milk's game loop**:
 ```lua
+start_up()
 while (game_is_running) {
  handle_events()
  invoke_your_tick_callback()
  invoke_your_render_callback()
 }
+shut_down()
 ```
