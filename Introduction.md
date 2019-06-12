@@ -5,14 +5,21 @@ milk is a very small, 2D game engine that is currently in development.
 To get milk up and running properly, a `res/main.lua` file needs to be present in milk's root directory.
 the `main.lua` file runs game initialization and returns a **game loop callback table**.
 ```
+local video = require("milk.video")
+local math = require("milk.math")
+
 -- game initialization goes here
+local texture = video.texture.new("player.png")
+local position = math.vec2.new(0, 0)
 
 local callbacks = {}
 function callbacks.tick()
  -- game logic goes here
+ position.x = position.x + 10
 end
 function callbacks.render()
  -- render calls go here
+ video.renderer.draw(texture, position)
 end
 return callbacks
 ```
