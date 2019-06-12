@@ -7,7 +7,8 @@ local keyboard = input.keyboard
 ```
 ```lua
 -- keys enum
-local keys = input.keyboard.keys 
+local keys = keyboard.keys 
+
 keys.A
 keys.B
 keys.C
@@ -87,8 +88,6 @@ keys.RSHIFT
 
 ```lua
 -- functions
-local keyboard = input.keyboard
-
 local is_pressed = keyboard.is_key_pressed([key]) -- returns true if key is currently down
 local was_pressed = keyboard.was_key_pressed([key]) -- returns true if key is currently down and was not down last frame
 local was_released = keyboard.was_key_released([key]) -- returns true if key is not currently down but was last frame
