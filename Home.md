@@ -8,6 +8,8 @@ It provides a small, solid **Lua** API for:
 * sound and music
 * mouse, keyboard and gamepad
 
+Check out the getting started guide [here](https://github.com/Straskal/milk/wiki/Getting-started)
+
 
 
 
