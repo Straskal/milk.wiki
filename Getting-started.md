@@ -45,7 +45,7 @@ game_start_up()
 -- the amount of times that this loop can run per second is known as 'frames per second' or 'FPS'
 while (game_is_running) { 
  -- handles any input events and updating the state of input devices
- -- because we are consuming input events from the user, this keeps the game loop from blocking
+ -- because we are consuming input events from the user, this keeps the game loop from blocking the event loop
  handle_events()       
 
  -- runs any necessary game logic and updates the state of the game
