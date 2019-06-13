@@ -1,5 +1,3 @@
-milk is a very small, 2D game engine that is currently in development.
-
 **Getting started**
 
 To get milk up and running properly, a `res/main.lua` file needs to be present in milk's root directory.
