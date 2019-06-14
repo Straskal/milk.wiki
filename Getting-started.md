@@ -1,3 +1,6 @@
+### Getting milk
+Check out the [releases](https://github.com/Straskal/milk/releases) page for the latest version of milk, which is packaged as a zip file with it's main executable and dependencies.
+
 ### milk's main script
 
 To get milk up and running properly, a `res/main.lua` file needs to be present in milk's root directory.
