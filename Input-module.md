@@ -1,12 +1,14 @@
 ```lua 
 local input = require("milk.input")
 ```
-### keyboard
+The input module provides support for mouse, keyboard and gamepad.
+
+## keyboard
 ```lua 
 local keyboard = input.keyboard
 ```
+#### Keys enum
 ```lua
--- keys enum
 local keys = keyboard.keys 
 
 keys.A
@@ -85,11 +87,15 @@ keys.LALT
 keys.RCTRL
 keys.RSHIFT
 ```
-
+#### Functions
 ```lua
--- functions
-local is_pressed = keyboard.is_key_pressed([key]) -- returns true if key is currently down
-local was_pressed = keyboard.was_key_pressed([key]) -- returns true if key is currently down and was not down last frame
-local was_released = keyboard.was_key_released([key]) -- returns true if key is not currently down but was last frame
+-- returns true if key is currently down
+local is_pressed = keyboard.is_key_pressed([key])
+
+-- returns true if key is currently down and was not down last frame
+local was_pressed = keyboard.was_key_pressed([key]) 
+
+-- returns true if key is not currently down but was last frame
+local was_released = keyboard.was_key_released([key]) 
 
 ```
