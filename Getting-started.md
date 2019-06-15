@@ -1,5 +1,8 @@
-### Getting milk
+## Getting milk
 Check out the [releases](https://github.com/Straskal/milk/releases) page for the latest version of milk, which is packaged as a zip file with it's main executable and dependencies.
+
+## Prerequisites
+Users should be familiar with Lua, an industry standard embedded scripting language that provides amazing documentation and is packed with a ton of cool features. Check it out at [http://www.lua.org/](http://www.lua.org/)
 
 ### milk's main script
 
