@@ -48,25 +48,33 @@ return callbacks
 ```
 
 ## Side quest: game loops
-The heart and soul of every real time video game is it's **game loop**. 
+The heart and soul of every real time video game is it's **game loop**.
 
 Here is some pseudo code:
 ```lua
 game_start_up()
 
--- a single iteration through this while loop is a 'game frame'.
+-- a single iteration through this loop is a 'game frame'
 -- the amount of times that this loop can run per second is known as 'frames per second' or 'FPS'
 while (game_is_running) { 
  -- handles any input events and updating the state of input devices
- -- because we are consuming input events from the user, this keeps the game loop from blocking the event loop
+ -- this prevents the game loop from blocking the window's event loop and freezing your application
  handle_events()       
 
  -- runs any necessary game logic and updates the state of the game
  -- (updating positions, calculating paths, stepping animations forward, etc...)
  run_game_logic()
 
- -- renders the updated game state to the screen        
- render()                 
+ -- clear the screen right before rendering it's updated state
+ -- if this step was skipped, every frame of your game would stack up onto each other!
+ clear_screen()
+
+ -- renders the updated game state to a screen buffer 
+ -- (buffer is a fancy word for a temporary location in memory)
+ render()
+
+ -- pastes that buffer to the screen so the player can enjoy your beautiful art work
+ present()     
 }
 
 game_shut_down()
@@ -78,7 +86,9 @@ game_start_up()
 while (game_is_running) {
  handle_events()
  invoke_your_tick_callback()
+ clear_screen()
  invoke_your_render_callback()
+ present()
 }
 
 game_shut_down()
