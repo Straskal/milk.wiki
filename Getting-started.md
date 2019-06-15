@@ -4,7 +4,7 @@ Users should be familiar with Lua, an industry standard embedded scripting langu
 ## Getting milk
 Check out the [releases](https://github.com/Straskal/milk/releases) page for the latest version of milk, which is packaged as a zip file with it's main executable and dependencies.
 
-### milk's main script
+## Hello milk
 
 To get milk up and running properly, a `res/main.lua` file needs to be present in milk's root directory.
 ```
@@ -14,33 +14,40 @@ To get milk up and running properly, a `res/main.lua` file needs to be present i
 --- main.lua
 ```
 
-The `main.lua` file runs game initialization logic and returns a **game loop callback table**. 
+The `main.lua` file is responsible for game initialization logic and returning a **game loop callback table** to milk. 
 
-Here is a simple example that just moves a texture to the right until its offscreen:
 ```lua
 local video = require("milk.video")
+local input = require("milk.input")
 
 -- game initialization logic
-local texture = video.texture.new("player.png")
-local position = { x = 0, y = 0 }
+video.window.set_title("Hello milk")
 
+-- store keys in a local variable for convenience
+local keys = input.keyboard.keys
+
+-- create the callback table
 local callbacks = {}
 
 -- game logic
 function callbacks.tick()
- position.x = position.x + 1
+ if input.keyboard.was_key_pressed(keys.SPACE) then
+  print("Hello milk!") -- prints "Hello milk!" to the console
+ end
+ if input.keyboard.was_key_released(keys.ESCAPE) then
+  video.window.close()
+ end
 end
 
--- render logic
+-- render logic goes here. we'll get to this later :)
 function callbacks.render()
- video.renderer.draw(texture, position)
 end
 
 -- return the callback table to milk
 return callbacks
 ```
 
-### Game loops
+## Side quest: game loops
 The heart and soul of every real time video game is it's **game loop**. 
 
 Here is some pseudo code:
