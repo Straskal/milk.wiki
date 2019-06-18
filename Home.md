@@ -1,6 +1,6 @@
 ## About milk
 milk is a small, Lua based 2D game engine written with the following goals in mind:
-* _to remain simple_ - milk makes no assumptions of how you want to write you game. There is no _milk way_ of doing things, only your own.
+* _to remain simple_ - milk makes no assumptions of how you want to write your game. There is no _milk way_ of doing things, only your own.
 * _to ease the process of learning game development_ - milk will have up to date documentation and tutorials for both milk and general game design patterns and methodologies.
 
 milk is a _not_ a feature packed game engine. It doesn't have "out of the box" support for scene graphs, collision detection, pathfinding, etc. Instead, milk aims to provide a small, yet solid, API for the following:  
