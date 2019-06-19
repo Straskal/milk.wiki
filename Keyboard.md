@@ -1,13 +1,8 @@
-The input module provides support for **mouse**, **keyboard** and **gamepad**.
+#### Package
 ```lua 
-local input = require("milk.input")
+local keyboard = require("milk.keyboard")
 ```
-
-## Keyboard
-```lua 
-local keyboard = input.keyboard
-```
-#### Keys enum
+#### Keys
 ```lua
 local keys = keyboard.keys 
 
