@@ -1,0 +1,36 @@
+#### Package
+```lua
+local graphics = require("milk.graphics")
+```
+
+\*Textures are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector. You can completely control the lifetime of a texture by always keeping a reference to it.
+
+#### Flip flags
+```lua
+local flip_flags = graphics.flip_flags
+
+flip_flags.NO_FLIP
+flip_flags.FLIP_X
+flip_flags.FLIP_Y
+
+-- flip flags can be or'd together
+local flip = flip_flags.FLIP_X | flip_flags.FLIP_Y
+```
+
+#### Functions
+```lua
+-- creates a new texture
+local texture = graphics.new_texture([string] texture_path)
+
+-- returns the width and height of the texture instance
+local w, h = texture:get_size()
+
+-- sets the game's virtual resolution
+graphics.set_virtual_resolution([int] w, [int] h)
+
+-- draws a texture to the screen at the given position
+graphics.draw([texture] tex, [vec2] position, [optional flip_flags] flags)
+
+-- draws a portion of the texture to the screen at a given position with flipping applied
+graphics.drawex([texture] tex, [vec2] position, [rect] source_rectangle, [optional flip_flags] flags)
+```
