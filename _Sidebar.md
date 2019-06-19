@@ -2,4 +2,4 @@
 
 API reference
 * [Video](https://github.com/Straskal/milk/wiki/Video-Module)
-* [Input](https://github.com/Straskal/milk/wiki/Input-module)
+* [Keyboard](https://github.com/Straskal/milk/wiki/Keyboard)
