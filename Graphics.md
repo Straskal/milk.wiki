@@ -36,6 +36,12 @@ local w, h = texture:get_size()
 -- sets the game's virtual resolution
 graphics.set_virtual_resolution([int] w, [int] h)
 
+-- draws a rectangle outline
+graphics.draw_rect([rect] rect, [color] color)
+
+-- draws a filled rectangle
+graphics.draw_filled_rect([rect] rect, [color] color)
+
 -- draws a texture to the screen at the given position
 graphics.draw(texture, [vec2] position, [optional flip_flags] flags)
 
