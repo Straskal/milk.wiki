@@ -24,6 +24,12 @@ local flip = flip_flags.FLIP_X | flip_flags.FLIP_Y
 -- creates a new texture
 local texture = graphics.new_texture([string] texture_path)
 
+-- get texture's filepath
+local texture_path = texture:get_path()
+
+-- get texture's reference count
+local texture_ref_count = texture:get_ref_count()
+
 -- returns the width and height of the texture instance
 local w, h = texture:get_size()
 
