@@ -31,8 +31,8 @@ local w, h = texture:get_size()
 graphics.set_virtual_resolution([int] w, [int] h)
 
 -- draws a texture to the screen at the given position
-graphics.draw([texture] tex, [vec2] position, [optional flip_flags] flags)
+graphics.draw(texture, [vec2] position, [optional flip_flags] flags)
 
 -- draws a portion of the texture to the screen at a given position with flipping applied
-graphics.drawex([texture] tex, [vec2] position, [rect] source_rectangle, [optional flip_flags] flags)
+graphics.drawex(texture, [vec2] position, [rect] source_rectangle, [optional flip_flags] flags)
 ```
