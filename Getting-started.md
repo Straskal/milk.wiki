@@ -17,30 +17,28 @@ To get milk up and running properly, a `res/main.lua` file needs to be present i
 The `main.lua` file is responsible for game initialization logic and returning a **game loop callback table** to milk. 
 
 ```lua
-local video = require("milk.video")
-local input = require("milk.input")
+local window = require("milk.window")
+local graphics = require("milk.graphics")
+local keyboard = require("milk.keyboard")
+local keys = keyboard.keys
 
 -- game initialization logic
-video.window.set_title("Hello milk")
+window.set_title("Hello milk")
 
--- store keys in a local variable for convenience
-local keys = input.keyboard.keys
-
--- create the callback table
 local callbacks = {}
 
 -- game logic
 function callbacks.tick()
- if input.keyboard.was_key_pressed(keys.SPACE) then
+ if keyboard.is_key_pressed(keys.SPACE) then
   print("Hello milk!") -- prints "Hello milk!" to the console
  end
- if input.keyboard.was_key_released(keys.ESCAPE) then
+ if keyboard.is_key_released(keys.ESCAPE) then
   video.window.close()
  end
 end
 
--- render logic goes here. we'll get to this later :)
-function callbacks.render()
+-- draw calls goes here.
+function callbacks.draw()
 end
 
 -- return the callback table to milk
@@ -87,7 +85,7 @@ while (game_is_running) {
  handle_events()
  invoke_your_tick_callback()
  clear_screen()
- invoke_your_render_callback()
+ invoke_your_draw_callback()
  present()
 }
 
