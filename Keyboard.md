@@ -86,14 +86,14 @@ keys.RSHIFT
 ```lua
 -- returns true if key is currently down
 -- *good for continuous key presses (movement, repeat shooting)
-keyboard.is_key_down([key])
+local is_down = keyboard.is_key_down([key])
 
 -- returns true if key is pressed
 -- *good for a one time key press (opening inventory, interacting with an NPC)
-keyboard.is_key_pressed([key]) 
+local is_pressed = keyboard.is_key_pressed([key]) 
 
 -- returns true if key is released
 -- *(shooting an arrow once a key is released)
-keyboard.is_key_released([key]) 
+local is_released = keyboard.is_key_released([key]) 
 
 ```
