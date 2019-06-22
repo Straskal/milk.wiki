@@ -38,7 +38,7 @@ graphics.set_virtual_resolution([int] w, [int] h)
 
 -- sets the draw color of all subsequent draw calls.
 -- color values range from 0-1
-graphics.set_draw_color(r, b, g, a)
+graphics.set_draw_color(r, g, b, a)
 
 -- draws a rectangle outline
 graphics.draw_rect(x, y, w, h)
