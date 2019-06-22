@@ -36,15 +36,22 @@ local w, h = texture:get_size()
 -- sets the game's virtual resolution
 graphics.set_virtual_resolution([int] w, [int] h)
 
+-- sets the draw color of all subsequent draw calls.
+-- color values range from 0-1
+graphics.set_draw_color(r, b, g, a)
+
 -- draws a rectangle outline
-graphics.draw_rect([rect] rect, [color] color)
+graphics.draw_rect(x, y, w, h)
 
 -- draws a filled rectangle
-graphics.draw_filled_rect([rect] rect, [color] color)
+graphics.draw_filled_rect(x, y, w, h)
 
 -- draws a texture to the screen at the given position
-graphics.draw(texture, [vec2] position, [optional flip_flags] flags)
+graphics.draw(texture, x, y, [optional flip_flags] flags)
 
 -- draws a portion of the texture to the screen at a given position with flipping applied
-graphics.drawex(texture, [vec2] position, [rect] source_rectangle, [optional flip_flags] flags)
+-- [int] x, y: position
+-- [int] sx, sy, sw, sh: source rectangle representing the portion of texture to draw
+-- [int] scale: scale the texture
+graphics.drawx(texture, x, y, sx, sy, sw, sh, scale, [optional] flags)
 ```
