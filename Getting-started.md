@@ -37,7 +37,7 @@ function callbacks.tick()
  end
 end
 
--- draw calls goes here.
+-- draw calls go here
 function callbacks.draw()
 end
 
