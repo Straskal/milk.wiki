@@ -6,3 +6,5 @@ API reference
 * [Keyboard](https://github.com/Straskal/milk/wiki/Keyboard)
 * [Mouse](https://github.com/Straskal/milk/wiki/Mouse)
 * [Window](https://github.com/Straskal/milk/wiki/Window)
+
+[Useful resources](https://github.com/Straskal/milk/wiki/Useful-resources)
