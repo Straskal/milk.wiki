@@ -33,7 +33,7 @@ function callbacks.tick()
   print("Hello milk!") -- prints "Hello milk!" to the console
  end
  if keyboard.is_key_released(keys.ESCAPE) then
-  video.window.close()
+  window.close()
  end
 end
 
