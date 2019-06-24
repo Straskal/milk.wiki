@@ -6,12 +6,11 @@ You can get the latest version of milk from the [releases](https://github.com/St
 
 ## Hello milk
 
-To get milk up and running properly, a `res/main.lua` file needs to be present in milk's root directory.
+To get milk up and running properly, a `main.lua` file needs to be present in milk's root directory.
 ```
 - game
 -- milk.exe
--- res
---- main.lua
+-- main.lua
 ```
 
 The `main.lua` file is responsible for game initialization logic and returning a **game loop callback table** to milk. 
