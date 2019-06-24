@@ -3,7 +3,7 @@
 local graphics = require("milk.graphics")
 ```
 
-\*Textures are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector. You can completely control the lifetime of a texture by always keeping a reference to it.
+\* Textures are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector. You can completely control the lifetime of a texture by always keeping a reference to it.
 
 \* milk supports bmp, jpg and png
 
