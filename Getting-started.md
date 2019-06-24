@@ -2,7 +2,7 @@
 Users should be familiar with Lua, an industry standard embedded scripting language that provides amazing documentation and is packed with a ton of cool features. Check it out at [http://www.lua.org/](http://www.lua.org/).
 
 ## Getting milk
-You can get the latest version of milk from the [releases](https://github.com/Straskal/milk/releases) page.
+You can get the latest version of milk from the [releases](https://github.com/Straskal/milk/releases) page and example projects from the [here](https://github.com/Straskal/milk/tree/master/examples).
 
 ## Hello milk
 
