@@ -4,6 +4,8 @@
 #### Lua 
 <https://www.lua.org/manual/5.3/>
 
+https://github.com/luarocks/lua-style-guide
+
 #### SDL
 <https://wiki.libsdl.org/APIByCategory>
 
