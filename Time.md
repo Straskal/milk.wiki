@@ -1,4 +1,4 @@
-#### Package
+### Package
 ```lua
 local time = require("milk.time")
 ```
