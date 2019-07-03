@@ -55,5 +55,5 @@ graphics.drawx(image, x, y, sx, sy, sw, sh, scale, [optional] flags)
 local image_path = tostring(image)
 
 -- returns the width and height of the image instance
-local w, h = image.get_size()
+local w, h = image:get_size()
 ```
