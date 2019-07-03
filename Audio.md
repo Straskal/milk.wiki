@@ -1,44 +1,93 @@
-#### Package
+### Package
 ```lua
 local audio = require("milk.audio")
 ```
 
-\* Sounds and music are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector. You can completely control the lifetime of a sound or music by always keeping a reference to it.
+\* Sound and music handles are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector.
 
 \* milk supports wav, ogg vorbis and mp3
 
-#### Functions
+### Functions
+#### Sample state
 ```lua
--- creates and returns a new sound
+local states = audio.states
+
+states.PLAYING
+states.PAUSED
+states.STOPPED
+```
+
+#### Audio
+```lua
+-- creates and returns a new sound instance
 local sound = audio.new_sound([string] sound_path)
 
--- get sound's file path
-local sound_path = sound:get_path()
-
--- get sound's reference count
-local sound_ref_count = sound:get_ref_count()
-
--- play a sound
-audio.play_sound(sound)
-
--- stop a sound
-audio.stop_sound(sound)
-
--- creates and returns a new music
+-- creates and returns a new music instance
 local music = audio.new_music([string] music_path)
 
+-- Gets the master volume (0-1)
+local master_volume = audio.get_master_volume()
+
+-- Sets the master volume (0-1)
+audio.set_master_volume([number] volume)
+```
+
+#### Sound
+```lua
+-- get sound's file path
+local sound_path = tostring(sound)
+
+-- play a sound
+sound:play([optional number] fade_time_in_seconds)
+
+-- loop a sound
+sound:loop([optional number] fade_time_in_seconds)
+
+-- pause a sound
+sound:pause()
+
+-- resume a paused sound
+sound:resume()
+
+-- stop a sound
+sound:stop()
+
+-- returns the state of the sound
+local state = sound.get_state()
+
+-- returns the sound's volume (0-1)
+local volume = sound:get_volume()
+
+-- sets the sound's volume (0-1)
+sound:set_volume([number] value)
+```
+
+#### Music
+```lua
 -- get music's file path
-local music_path = music:get_path()
+local music_path = tostring(music)
 
--- get music's reference count
-local music_ref_count = music:get_ref_count()
+-- play a music
+music:play([optional number] fade_time_in_seconds)
 
--- play music once with optional fade in
-audio.play_music(music, [optional int] fade_in_time_in_seconds)
+-- loop a music
+music:loop([optional number] fade_time_in_seconds)
 
--- play music on a loop with optional fade in
-audio.loop_music(music, [optional int] fade_in_time_in_seconds)
+-- pause a music
+music:pause()
 
--- stop music with optional fade out
-audio.stop_music([optional int] fade_out_time_in_seconds)
+-- resume a paused music
+music:resume()
+
+-- stop a music
+music:stop()
+
+-- returns the state of the music
+local state = music.get_state()
+
+-- returns the music's volume (0-1)
+local volume = music:get_volume()
+
+-- sets the music's volume (0-1)
+music:set_volume([number] value)
 ```
