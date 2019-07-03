@@ -3,7 +3,8 @@
 local window = require("milk.window")
 ```
 
-#### Functions
+### Functions
+#### Window
 ```lua
 -- returns window's title
 local title = window.get_title()
