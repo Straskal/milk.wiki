@@ -9,6 +9,8 @@ local audio = require("milk.audio")
 
 \* Sound instances cannot be played multiple times simultaneously. Ex: If you want to play 3 simultaneous shoot sounds, you will need 3 instances.
 
+\* Sound and music instances are very lightweight objects. Creating multiple instances of the same sound or music won’t actually load the resource multiple times.
+
 \* milk supports wav, ogg vorbis and mp3
 
 ### Enums
