@@ -1,12 +1,13 @@
-#### Package
+### Package
 ```lua
 local graphics = require("milk.graphics")
 ```
 
-\* Textures are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector. You can completely control the lifetime of a texture by always keeping a reference to it.
+\* Image handles are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector.
 
 \* milk supports bmp, jpg and png
 
+### Enums
 #### Flip flags
 ```lua
 local flip_flags = graphics.flip_flags
@@ -19,19 +20,11 @@ flip_flags.FLIP_Y
 local flip = flip_flags.FLIP_X | flip_flags.FLIP_Y
 ```
 
-#### Functions
+### Functions
+#### Graphics
 ```lua
--- creates a new texture
-local texture = graphics.new_texture([string] texture_path)
-
--- get texture's filepath
-local texture_path = texture:get_path()
-
--- get texture's reference count
-local texture_ref_count = texture:get_ref_count()
-
--- returns the width and height of the texture instance
-local w, h = texture:get_size()
+-- creates a new image
+local image = graphics.new_image([string] file_path)
 
 -- sets the game's virtual resolution
 graphics.set_virtual_resolution([int] w, [int] h)
@@ -47,11 +40,20 @@ graphics.draw_rect([number] x, [number] y, [number] w, [number] h)
 graphics.draw_filled_rect([number] x, [number] y, [number] w, [number] h)
 
 -- draws a texture to the screen at the given position
-graphics.draw(texture, [number] x, [number] y, [optional flip_flags] flags)
+graphics.draw(image, [number] x, [number] y, [optional flip_flags] flags)
 
--- draws a portion of the texture to the screen at a given position with flipping applied
+-- draws a portion of the image to the screen at a given position with flipping applied
 -- [number] x, y: position
 -- [int] sx, sy, sw, sh: source rectangle representing the portion of texture to draw
 -- [number] scale: scale the texture
-graphics.drawx(texture, x, y, sx, sy, sw, sh, scale, [optional] flags)
+graphics.drawx(image, x, y, sx, sy, sw, sh, scale, [optional] flags)
+```
+
+#### Image
+```lua
+-- get image's filepath
+local image_path = tostring(image)
+
+-- returns the width and height of the image instance
+local w, h = image.get_size()
 ```
