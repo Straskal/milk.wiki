@@ -8,5 +8,6 @@ API reference
 * [Keyboard](https://github.com/Straskal/milk/wiki/Keyboard)
 * [Mouse](https://github.com/Straskal/milk/wiki/Mouse)
 * [Window](https://github.com/Straskal/milk/wiki/Window)
+* [Time](https://github.com/Straskal/milk/wiki/Time)
 
 [Useful resources](https://github.com/Straskal/milk/wiki/Useful-resources)
