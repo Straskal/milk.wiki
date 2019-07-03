@@ -5,6 +5,10 @@ local audio = require("milk.audio")
 
 \* Sound and music handles are reference counted and freed from memory once the reference count is equal to zero. The reference counting system relies on Lua's garbage collector.
 
+\* Only one music instance can be played at one time
+
+\* Sound instances cannot be played simultaneously. Ex: If you want to play 3 simultaneous shoot sounds, you will need 3 instances.
+
 \* milk supports wav, ogg vorbis and mp3
 
 ### Enums
