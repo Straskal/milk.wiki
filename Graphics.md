@@ -7,6 +7,8 @@ local graphics = require("milk.graphics")
 
 \* milk supports bmp, jpg and png
 
+\* Image instances are very lightweight objects. Creating an instance of the same image won’t actually load the image file multiple times.
+
 ### Enums
 #### Flip flags
 ```lua
@@ -39,7 +41,7 @@ graphics.draw_rect([number] x, [number] y, [number] w, [number] h)
 -- draws a filled rectangle
 graphics.draw_filled_rect([number] x, [number] y, [number] w, [number] h)
 
--- draws a texture to the screen at the given position
+-- draws an image to the screen at the given position
 graphics.draw(image, [number] x, [number] y, [optional flip_flags] flags)
 
 -- draws a portion of the image to the screen at a given position with flipping applied
