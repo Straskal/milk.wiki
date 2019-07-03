@@ -1,7 +1,8 @@
-#### Package
+### Package
 ```lua 
 local keyboard = require("milk.keyboard")
 ```
+### Enums
 #### Keys
 ```lua
 local keys = keyboard.keys 
@@ -82,7 +83,8 @@ keys.LALT
 keys.RCTRL
 keys.RSHIFT
 ```
-#### Functions
+### Functions
+#### Keyboard
 ```lua
 -- returns true if key is currently down
 -- *good for continuous key presses (movement, repeat shooting)
