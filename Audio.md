@@ -7,7 +7,7 @@ local audio = require("milk.audio")
 
 \* milk supports wav, ogg vorbis and mp3
 
-### Functions
+### Enums
 #### Sample state
 ```lua
 local states = audio.states
@@ -17,6 +17,7 @@ states.PAUSED
 states.STOPPED
 ```
 
+### Functions
 #### Audio
 ```lua
 -- creates and returns a new sound instance
