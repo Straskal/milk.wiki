@@ -21,13 +21,16 @@ local graphics = require("milk.graphics")
 local keyboard = require("milk.keyboard")
 local keys = keyboard.keys
 
--- game initialization logic
-window.set_title("Hello milk")
+local game = {}
 
-local callbacks = {}
+-- game initialization logic
+function game:start()
+ window.set_title("Hello milk")
+ print("game started!")
+end
 
 -- game logic
-function callbacks.tick()
+function game:tick()
  if keyboard.is_key_pressed(keys.SPACE) then
   print("Hello milk!") -- prints "Hello milk!" to the console
  end
@@ -37,11 +40,15 @@ function callbacks.tick()
 end
 
 -- draw calls go here
-function callbacks.draw()
+function game:draw()
+end
+
+function game:stop()
+ print("game stopped!")
 end
 
 -- return the callback table to milk
-return callbacks
+return game
 ```
 
 ## Side quest: game loops
@@ -79,6 +86,7 @@ game_shut_down()
 Here is some pseudo code of **milk's game loop**:
 ```lua
 game_start_up()
+invoke_your_start_callback()
 
 while (game_is_running) {
  handle_events()
@@ -88,6 +96,7 @@ while (game_is_running) {
  present()
 }
 
+invoke_your_stop_callback()
 game_shut_down()
 ```
 
