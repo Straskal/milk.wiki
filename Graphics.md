@@ -9,19 +9,6 @@ local graphics = require("milk.graphics")
 
 \* Image instances are very lightweight objects. Creating an instance of the same image won’t actually load the image file multiple times.
 
-### Enums
-#### Flip flags
-```lua
-local flip_flags = graphics.flip_flags
-
-flip_flags.NO_FLIP
-flip_flags.FLIP_X
-flip_flags.FLIP_Y
-
--- flip flags can be or'd together
-local flip = flip_flags.FLIP_X | flip_flags.FLIP_Y
-```
-
 ### Functions
 #### Graphics
 ```lua
@@ -42,13 +29,15 @@ graphics.draw_rect([number] x, [number] y, [number] w, [number] h)
 graphics.draw_filled_rect([number] x, [number] y, [number] w, [number] h)
 
 -- draws an image to the screen at the given position
-graphics.draw(image, [number] x, [number] y, [optional flip_flags] flags)
+graphics.draw(image, [number] x, [number] y)
 
--- draws a portion of the image to the screen at a given position with flipping applied
+-- draws a portion of the image to the screen at a given position whilst doing extra cool stuff
 -- [number] x, y: position
--- [int] sx, sy, sw, sh: source rectangle representing the portion of texture to draw
--- [number] scale: scale the texture
-graphics.drawx(image, x, y, sx, sy, sw, sh, scale, [optional] flags)
+-- [int] srcx, srcy, srcw, srch: source rectangle representing the portion of texture to draw
+-- [number] scx: scale the image horizontally - negative value will flip the image
+-- [number] scy: scale the image vertically - negative value will flip the image
+-- [number] angle: the angle in which to draw the image
+graphics.drawx(image, x, y, srcx, srcy, srcw, srch, scx, scy, angle)
 ```
 
 #### Image
