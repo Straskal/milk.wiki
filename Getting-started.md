@@ -43,6 +43,7 @@ end
 function game:draw()
 end
 
+-- game shut down logic
 function game:stop()
  print("game stopped!")
 end
