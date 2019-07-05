@@ -12,6 +12,9 @@ local title = window.get_title()
 -- sets the window's title
 window.set_title([string] title)
 
+-- sets the window's icon. (a 32x32 image is probably best)
+window.set_icon([string] file_path)
+
 -- returns the window's width and height
 local w, h = window.get_size()
 
