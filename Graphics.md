@@ -15,6 +15,9 @@ local graphics = require("milk.graphics")
 -- creates a new image
 local image = graphics.new_image([string] file_path)
 
+-- gets the game's virtual resolution
+local resw, resh = graphics.get_virtual_resolution()
+
 -- sets the game's virtual resolution
 graphics.set_virtual_resolution([int] w, [int] h)
 
