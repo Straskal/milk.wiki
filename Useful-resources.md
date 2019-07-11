@@ -6,6 +6,10 @@
 
 https://github.com/luarocks/lua-style-guide
 
+https://github.com/trixnz/vscode-lua
+
+https://github.com/mpeterv/luacheck
+
 #### SDL
 <https://wiki.libsdl.org/APIByCategory>
 
