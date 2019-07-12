@@ -17,6 +17,8 @@ You can get the latest version of milk from the [releases](https://github.com/St
 ## Making a game
 milk assumes that your game is completely written from scratch in Lua. milk does not provide a game loop, however, it does provide all of the necessary functions to make a game. See the API reference.
 
+There is a main game loop script in milks repo. It runs both game logic and rendering at a fixed time step (60 fps).
+
 #### Further reading on game loops
 * [https://gameprogrammingpatterns.com/game-loop.html](https://gameprogrammingpatterns.com/game-loop.html)
 * [https://dewitters.com/dewitters-gameloop/](https://dewitters.com/dewitters-gameloop/)
