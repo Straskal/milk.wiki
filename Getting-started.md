@@ -12,7 +12,7 @@ If you want a __cool beans__ time developing a game, use Visual Studio Code. It 
 milks repo has a boiler plate `.vscode/launch.json` file for setting up `Lua Debug`
 
 ## Getting milk
-You can get the latest version of milk from the [releases](https://github.com/Straskal/milk/releases) page and example projects from the [here](https://github.com/Straskal/milk/tree/master/examples).
+You can get the latest version of milk from the [releases](https://github.com/Straskal/milk/releases) page.
 
 ## Making a game
 milk assumes that your game is completely written from scratch in Lua. milk does not provide a game loop, however, it does provide all of the necessary functions to make a game. See the API reference.
