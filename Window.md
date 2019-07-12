@@ -30,6 +30,6 @@ window.set_fullscreen([bool] toggle)
 -- closes the window and the ends the application
 window.close()
 
-— returns true if the user has requested to close the window. This should be used in order to break your game loop.
+—- returns true if the user has requested to close the window. This should be used in order to break your game loop.
 Local should_close = window.should_close()
 ```
