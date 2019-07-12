@@ -1,14 +1,14 @@
 ## About milk
 \* milk is still very early in development. As of right now, both milk and it's documentation are intended for internal use.
 
-milk is a framework-based 2d game engine. It provides a small, solid Lua API for the following:
+milk is a 2d game making library. It provides a small, solid Lua API for the following:
 * window management
 * textures and drawing
 * sound and music
 * time and time manipulation
 * mouse, keyboard and ~~gamepad~~
 
-milk is _not_ a feature packed game engine. It doesn't provide built-in support for scene graphs, physics, data structures, or even math. There are plenty of open source Lua libraries online that meet those needs, and any of them can be used with milk.
+milk is _not_ a game engine. It doesn't provide built-in support for game loops, scene graphs, physics, data structures, or even math. There are plenty of open source Lua libraries online that meet those needs, and any of them can be used with milk.
 
 ## Inspiration
 milk started off as a learning experience as I wanted to understand how games are written from scratch.
