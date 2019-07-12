@@ -16,10 +16,10 @@ local graphics = require("milk.graphics")
 local image = graphics.new_image([string] file_path)
 
 -- gets the game's virtual resolution
-local resw, resh = graphics.get_virtual_resolution()
+local resw, resh = graphics.get_resolution()
 
 -- sets the game's virtual resolution
-graphics.set_virtual_resolution([int] w, [int] h)
+graphics.set_resolution([int] w, [int] h)
 
 -- sets the draw color of all subsequent draw calls.
 -- color values range from 0-1
