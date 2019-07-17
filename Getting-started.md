@@ -15,7 +15,6 @@ milks repo has a boiler plate `.vscode/launch.json` file for setting up `Lua Deb
 You can get the latest version of milk from the [releases](https://github.com/Straskal/milk/releases) page.
 
 ## Making a game
-milk assumes that your game is completely written from scratch in Lua. milk does not provide a game loop, however, it does provide all of the necessary functions to make a game. See the API reference.
 
 There is a main game loop script in milks repo. It runs both game logic and rendering at a fixed time step (60 fps).
 
